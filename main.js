@@ -20,7 +20,7 @@ Hooks.once('init', async function () {
     initApi();
     initChatController();
     
-    return loadTemplates(['modules/simple-countdown/template/countdown_panel.hbs']);
+    return foundry.applications.handlebars.loadTemplates(['modules/simple-countdown/template/countdown_panel.hbs']);
     
 });
 
