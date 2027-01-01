@@ -2,6 +2,7 @@ import { CountDownForm } from "./CountDownForm.js";
 import { VISIBILITY_MODE } from "./models.js"
 
 export function initChatController() {
+    const { ChatLog } = foundry.applications.sidebar.tabs;
 
     ChatLog.MESSAGE_PATTERNS["scd"] = new RegExp("^(/scd )([^]*)", "i");
 
